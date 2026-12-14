@@ -50,7 +50,7 @@ function adatto(b){
   return ok;
 }
 function carta(b, colorata){
-  var q = encodeURIComponent(perCercare(b)), url = "https://www.youtube.com/watch?v=" + b.yt;
+  var q = encodeURIComponent(perCercare(b)), url = "https://www.youtube.com/watch?v=" + b.yt + (b.da ? "&t=" + b.da + "s" : "");
   var sp = b.spotify || ("https://open.spotify.com/search/" + q), td = b.tidal || ("https://listen.tidal.com/search?q=" + q);
   var tags = b.tag.map(function(t){ var si = scelti.luogo.indexOf(t) >= 0 || scelti.momento.indexOf(t) >= 0; return '<span class="tag' + (si ? " si" : "") + '">' + esc(t) + '</span>'; }).join("");
   return '<article class="brano' + (colorata ? " consigliato" : "") + '" data-yt="' + b.yt + '">'
