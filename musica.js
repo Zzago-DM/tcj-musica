@@ -64,7 +64,7 @@ function carta(b, colorata){
     + '<div class="link"><a class="l-yt" href="' + url + '" target="_blank" rel="noopener">▶ YouTube</a>'
     + '<a class="l-sp" href="' + sp + '" target="_blank" rel="noopener" title="' + (b.spotify ? "Apri su Spotify" : "Cerca su Spotify") + '">Spotify</a>'
     + '<a class="l-td" href="' + td + '" target="_blank" rel="noopener" title="' + (b.tidal ? "Apri su Tidal" : "Cerca su Tidal") + '">Tidal</a>'
-    + (MASTER ? '<button type="button" class="l-cons' + (ORA && ORA.yt === b.yt ? " on" : "") + '" data-cons="' + b.yt + '" title="Consiglialo ora a tutti: compare in cima qui e nella chat di gruppo">📣 Consiglia</button>' : "")
+    + (MASTER ? '<button type="button" class="l-cons' + (ORA && ORA.yt === b.yt ? " on" : "") + '" data-cons="' + b.yt + '" title="Consiglialo ora a tutti: compare in cima qui e nella chat di gruppo">📣 Consiglia ora a tutti</button>' : "")
     + '</div>'
     + '</div></article>';
 }
