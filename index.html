@@ -31,6 +31,10 @@
     <div class="filtri" id="f-momenti" role="group" aria-label="Cosa succede"><span class="f-tit">Momento</span></div>
   </div>
 
+  <section class="ora" id="ora" hidden aria-live="polite">
+    <div class="ora-testa"><span class="ora-tit">🎵 Consigliato ora dal Master</span><button type="button" class="ora-togli" id="ora-togli" hidden>✕ Togli il consiglio</button></div>
+    <div class="ora-brano" id="ora-brano"></div>
+  </section>
   <h2 class="gruppo-t" id="t-consigliati" hidden>Consigliati</h2>
   <div class="griglia" id="consigliati"></div>
   <h2 class="gruppo-t spento" id="t-altri" hidden>Gli altri brani</h2>
@@ -40,6 +44,7 @@
 
 <script src="dati/brani.js"></script>
 <script src="musica.js"></script>
+<script src="proposte.js"></script>
 <!-- menu dei siti della campagna (unico, sta nel sito completo) -->
 <script src="https://zzago-dm.github.io/careless-journey/js/siti-menu.js" defer></script>
 </body>
