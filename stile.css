@@ -7,8 +7,10 @@
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text);font-family:"EB Garamond",Georgia,serif;font-size:17px;line-height:1.5;
-  background-image:radial-gradient(ellipse at 50% -10%,rgba(var(--ard-rgb),.13),transparent 60%);background-attachment:fixed}
+body{position:relative;margin:0;background:var(--bg);color:var(--text);font-family:"EB Garamond",Georgia,serif;font-size:17px;line-height:1.5}
+/* luce in cima alla pagina. Non usare background-attachment:fixed: sui PC vecchi ridisegna tutto a ogni movimento */
+body::before{content:"";position:absolute;top:0;left:0;right:0;height:100vh;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse at 50% -10%,rgba(var(--ard-rgb),.13),transparent 60%)}
 button,input{font:inherit;color:inherit}
 a{color:inherit}
 
