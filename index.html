@@ -6,11 +6,10 @@
 <title>Musica · The Careless Journey</title>
 <meta name="theme-color" content="#0c0507">
 <link rel="icon" type="image/png" sizes="64x64" href="icona-64.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icona-512.png">
 <link rel="apple-touch-icon" href="icona-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cinzel+Decorative:wght@700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="stile.css">
+<!-- cambiando uno di questi file si alza il numero dopo ?v=, così nessuno resta con metà sito vecchio -->
+<link rel="stylesheet" href="stile.css?v=2">
 </head>
 <body>
 
@@ -36,15 +35,18 @@
     <div class="ora-brano" id="ora-brano"></div>
   </section>
   <h2 class="gruppo-t" id="t-consigliati" hidden>Consigliati</h2>
+  <p class="nota" id="anche" hidden></p>
   <div class="griglia" id="consigliati"></div>
   <h2 class="gruppo-t spento" id="t-altri" hidden>Gli altri brani</h2>
   <div class="griglia altri" id="altri"></div>
   <p class="vuoto" id="vuoto" hidden>Nessun brano corrisponde alla ricerca.</p>
 </main>
 
-<script src="dati/brani.js"></script>
-<script src="musica.js"></script>
-<script src="proposte.js"></script>
+<script>/* se un file non arriva lo dico, invece di lasciare la pagina vuota */
+function nonArriva(){var v=document.getElementById("vuoto");v.textContent="Non riesco a caricare i brani. Controlla la connessione e ricarica la pagina.";v.hidden=false;}</script>
+<script src="dati/brani.js?v=2" onerror="nonArriva()"></script>
+<script src="musica.js?v=2" onerror="nonArriva()"></script>
+<script src="proposte.js?v=2"></script>
 <!-- menu dei siti della campagna (unico, sta nel sito completo) -->
 <script src="https://zzago-dm.github.io/careless-journey/js/siti-menu.js" defer></script>
 </body>
